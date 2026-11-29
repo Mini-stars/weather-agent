@@ -72,7 +72,7 @@ LLM 第一次响应可能返回工具调用请求，而不是最终答案。因�
 ## 4. 项目结构
 
 ```text
-stage3_weather_agent/
+weather-agent/
 ├── agent.py           # Agent 核心逻辑和 Python 工具
 ├── evaluate.py        # Agent 评测脚本
 ├── eval_cases.json    # 评测案例数据
@@ -95,7 +95,7 @@ stage3_weather_agent/
 
 ### 5.2 安装 Python 依赖
 
-进入 `stage3_weather_agent` 项目目录。
+进入 `weather-agent` 项目目录。
 
 创建虚拟环境：
 
