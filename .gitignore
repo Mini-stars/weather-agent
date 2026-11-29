@@ -1,0 +1,18 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# Python 虚拟环境
+.venv/
+venv/
+
+# 本地环境变量和敏感配置
+.env
+.env.*
+
+# 日志文件
+*.log
+
+# IDE 本地配置
+.vscode/
+.idea/

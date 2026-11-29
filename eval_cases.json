@@ -1,0 +1,33 @@
+[
+    {
+    "id":1,
+    "question":"请查询台北的模拟天气",
+    "expected_tools":["get_weather"],
+    "expected_result":25,
+    "expected_unit":"celsius"
+    },
+
+    {"id":2,
+    "question":"请查询广州的模拟天气",
+    "expected_tools":["get_weather"],
+    "expected_result":28,
+    "expected_unit":"celsius"},
+
+     {"id":3,
+    "question":"请查询北京的模拟天气",
+    "expected_tools":["get_weather"],
+    "expected_result":18,
+    "expected_unit":"celsius"},
+
+     {"id":4,
+    "question":"请查询台北的模拟天气，再将台北的模拟温度转为华氏度",
+    "expected_tools":["get_weather","convert_temperature"],
+    "expected_result":77,
+    "expected_unit":"fahrenheit"},
+
+     {"id":5,
+    "question":"请将68华氏度转换为摄氏度",
+    "expected_tools":["convert_temperature"],
+    "expected_result":20,
+    "expected_unit":"celsius"}
+]
