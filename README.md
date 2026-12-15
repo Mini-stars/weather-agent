@@ -1,3 +1,4 @@
+[English](README.en.md) | 简体中文
 # Weather Agent
 
 基于 Python、Ollama 和 LLM Function Calling 实现的轻量级天气工具 Agent。
